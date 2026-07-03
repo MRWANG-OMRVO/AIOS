@@ -1,0 +1,43 @@
+.brand-section {
+  background: var(--color-surface);
+}
+
+.brand-section__grid {
+  display: grid;
+  gap: var(--space-48);
+  grid-template-columns: 0.8fr 1fr;
+}
+
+.brand-section__copy {
+  display: grid;
+  gap: var(--space-32);
+  color: var(--color-neutral-600);
+}
+
+.metric-row {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.metric-card {
+  display: grid;
+  gap: var(--space-8);
+  padding: var(--space-24);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-card);
+  background: var(--color-background);
+}
+
+.metric-card strong {
+  color: var(--color-primary);
+  font-size: 36px;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .brand-section__grid,
+  .metric-row {
+    grid-template-columns: 1fr;
+  }
+}

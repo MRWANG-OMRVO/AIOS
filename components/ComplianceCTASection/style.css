@@ -1,0 +1,9 @@
+.compliance-cta-section {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.compliance-cta-section .button--primary {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}

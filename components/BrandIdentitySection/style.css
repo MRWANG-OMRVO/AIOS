@@ -1,0 +1,31 @@
+.brand-identity-section {
+  background: var(--color-surface);
+}
+
+.brand-identity-section__grid {
+  display: grid;
+  align-items: center;
+  gap: var(--space-48);
+  grid-template-columns: 220px 1fr;
+}
+
+.brand-identity-section__mark {
+  aspect-ratio: 1;
+  border-radius: var(--radius-card);
+  background: var(--color-primary);
+}
+
+.brand-identity-section p:last-child {
+  margin-top: var(--space-16);
+  color: var(--color-neutral-600);
+}
+
+@media (max-width: 760px) {
+  .brand-identity-section__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-identity-section__mark {
+    width: 160px;
+  }
+}

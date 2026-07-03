@@ -1,0 +1,9 @@
+.technology-cta-section {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.technology-cta-section .button--primary {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}

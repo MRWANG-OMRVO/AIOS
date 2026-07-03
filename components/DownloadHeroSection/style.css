@@ -1,0 +1,9 @@
+.download-hero-section {
+  background: var(--color-surface);
+}
+
+.download-hero-section p:not(.eyebrow) {
+  margin-top: var(--space-24);
+  color: var(--color-neutral-600);
+  font-size: 20px;
+}

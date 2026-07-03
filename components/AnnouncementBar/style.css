@@ -1,0 +1,21 @@
+.announcement-bar {
+  background: var(--color-neutral-950);
+  color: var(--color-surface);
+}
+
+.announcement-bar__inner {
+  display: flex;
+  width: min(100%, var(--max-width));
+  min-height: 40px;
+  margin: 0 auto;
+  padding: 0 var(--space-24);
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-12);
+  font-size: 14px;
+}
+
+.announcement-bar__label {
+  color: var(--color-secondary);
+  font-weight: 700;
+}

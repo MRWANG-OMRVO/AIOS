@@ -1,0 +1,34 @@
+.product-specification-section {
+  background: var(--color-background);
+}
+
+.product-specification-section__list {
+  display: grid;
+  gap: var(--space-12);
+  margin: 0;
+}
+
+.product-specification-section__list div {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: 0.35fr 1fr;
+  padding: var(--space-16);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.product-specification-section dt {
+  font-weight: 700;
+}
+
+.product-specification-section dd {
+  margin: 0;
+  color: var(--color-neutral-600);
+}
+
+@media (max-width: 760px) {
+  .product-specification-section__list div {
+    grid-template-columns: 1fr;
+  }
+}

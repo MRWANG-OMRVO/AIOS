@@ -1,0 +1,9 @@
+.technology-platform-section {
+  background: var(--color-surface);
+}
+
+.technology-platform-section__lead {
+  max-width: 760px;
+  margin: calc(var(--space-16) * -1) 0 var(--space-32);
+  color: var(--color-neutral-600);
+}

@@ -1,0 +1,22 @@
+.product-cta-section {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.product-cta-section__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-24);
+}
+
+.product-cta-section .button--primary {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+@media (max-width: 760px) {
+  .product-cta-section__inner {
+    display: grid;
+  }
+}

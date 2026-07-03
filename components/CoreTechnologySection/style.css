@@ -1,0 +1,12 @@
+.core-technology-section {
+  background: var(--color-background);
+}
+
+.feature-list--light div {
+  border-color: var(--color-neutral-200);
+  background: var(--color-surface);
+}
+
+.feature-list--light p {
+  color: var(--color-neutral-600);
+}

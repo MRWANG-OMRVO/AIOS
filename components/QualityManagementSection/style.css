@@ -1,0 +1,9 @@
+.quality-management-section {
+  background: var(--color-background);
+}
+
+.quality-management-section__lead {
+  max-width: 780px;
+  margin: calc(var(--space-16) * -1) 0 var(--space-32);
+  color: var(--color-neutral-600);
+}

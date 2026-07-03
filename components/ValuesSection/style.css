@@ -1,0 +1,35 @@
+.values-section {
+  background: var(--color-background);
+}
+
+.values-grid {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.values-grid article {
+  display: grid;
+  gap: var(--space-16);
+  padding: var(--space-24);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.values-grid span {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.values-grid p {
+  color: var(--color-neutral-600);
+}
+
+@media (max-width: 860px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}

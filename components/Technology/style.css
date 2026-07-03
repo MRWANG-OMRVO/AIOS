@@ -1,0 +1,63 @@
+.technology-section {
+  background: var(--color-neutral-950);
+  color: var(--color-surface);
+}
+
+.technology-section__grid {
+  display: grid;
+  align-items: center;
+  gap: var(--space-48);
+  grid-template-columns: 1fr 1fr;
+}
+
+.technology-section__media {
+  display: grid;
+  min-height: 420px;
+  place-items: center;
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-card);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 700;
+}
+
+.technology-section__content {
+  display: grid;
+  gap: var(--space-24);
+}
+
+.technology-section__content > p:not(.eyebrow) {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.feature-list {
+  display: grid;
+  gap: var(--space-12);
+}
+
+.feature-list div {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding: var(--space-16);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-card);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.feature-list span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+}
+
+@media (max-width: 860px) {
+  .technology-section__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .technology-section__media {
+    min-height: 300px;
+  }
+}

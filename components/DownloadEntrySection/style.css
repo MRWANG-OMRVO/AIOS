@@ -1,0 +1,7 @@
+.download-entry-section {
+  background: var(--color-background);
+}
+
+.download-entry-section .button {
+  margin-top: var(--space-24);
+}

@@ -1,0 +1,32 @@
+.technology-hero-section {
+  background: var(--color-surface);
+}
+
+.technology-hero-section__grid {
+  display: grid;
+  align-items: center;
+  gap: var(--space-48);
+  grid-template-columns: 1fr 0.8fr;
+}
+
+.technology-hero-section p:not(.eyebrow) {
+  margin-top: var(--space-24);
+  color: var(--color-neutral-600);
+  font-size: 20px;
+}
+
+.technology-hero-section__media {
+  display: grid;
+  min-height: 360px;
+  place-items: center;
+  border-radius: var(--radius-card);
+  background: var(--color-neutral-100);
+  color: var(--color-neutral-600);
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .technology-hero-section__grid {
+    grid-template-columns: 1fr;
+  }
+}

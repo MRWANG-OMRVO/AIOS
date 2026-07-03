@@ -1,0 +1,287 @@
+@import url("/components/AnnouncementBar/style.css");
+@import url("/components/Header/style.css");
+@import url("/components/Hero/style.css");
+@import url("/components/Brand/style.css");
+@import url("/components/FeaturedProducts/style.css");
+@import url("/components/Technology/style.css");
+@import url("/components/Compliance/style.css");
+@import url("/components/BlogPreview/style.css");
+@import url("/components/DownloadPreview/style.css");
+@import url("/components/FAQPreview/style.css");
+@import url("/components/Newsletter/style.css");
+@import url("/components/Footer/style.css");
+@import url("/components/AboutSection/style.css");
+@import url("/components/MissionSection/style.css");
+@import url("/components/VisionSection/style.css");
+@import url("/components/ValuesSection/style.css");
+@import url("/components/TimelineSection/style.css");
+@import url("/components/BrandStorySection/style.css");
+@import url("/components/BrandPhilosophySection/style.css");
+@import url("/components/BrandPromiseSection/style.css");
+@import url("/components/BrandIdentitySection/style.css");
+@import url("/components/BrandStandardSection/style.css");
+@import url("/components/ProductHeroSection/style.css");
+@import url("/components/ProductCategorySection/style.css");
+@import url("/components/FeaturedProductsSection/style.css");
+@import url("/components/ProductGridSection/style.css");
+@import url("/components/ProductFilterSection/style.css");
+@import url("/components/ProductComparisonSection/style.css");
+@import url("/components/ProductFAQSection/style.css");
+@import url("/components/ProductCTASection/style.css");
+@import url("/components/ProductGallerySection/style.css");
+@import url("/components/ProductOverviewSection/style.css");
+@import url("/components/ProductSpecificationSection/style.css");
+@import url("/components/ProductIngredientSection/style.css");
+@import url("/components/ProductFeatureSection/style.css");
+@import url("/components/ProductComplianceSection/style.css");
+@import url("/components/ProductDownloadSection/style.css");
+@import url("/components/RelatedProductsSection/style.css");
+@import url("/components/TechnologyHeroSection/style.css");
+@import url("/components/CoreTechnologySection/style.css");
+@import url("/components/TechnologyPlatformSection/style.css");
+@import url("/components/ManufacturingProcessSection/style.css");
+@import url("/components/QualityAssuranceSection/style.css");
+@import url("/components/LaboratoryTestingSection/style.css");
+@import url("/components/InnovationTimelineSection/style.css");
+@import url("/components/TechnologyFAQSection/style.css");
+@import url("/components/TechnologyCTASection/style.css");
+@import url("/components/ComplianceHeroSection/style.css");
+@import url("/components/QualityManagementSection/style.css");
+@import url("/components/CertificationSection/style.css");
+@import url("/components/ClaimsEvidenceSection/style.css");
+@import url("/components/RegulatorySection/style.css");
+@import url("/components/ComplianceDownloadSection/style.css");
+@import url("/components/ComplianceFAQSection/style.css");
+@import url("/components/ComplianceCTASection/style.css");
+@import url("/components/DownloadHeroSection/style.css");
+@import url("/components/ProductDocumentSection/style.css");
+@import url("/components/ComplianceDocumentSection/style.css");
+@import url("/components/BrandAssetSection/style.css");
+@import url("/components/MarketingMaterialSection/style.css");
+@import url("/components/MediaResourceSection/style.css");
+@import url("/components/VersionHistorySection/style.css");
+@import url("/components/DownloadFAQSection/style.css");
+@import url("/components/DownloadCTASection/style.css");
+@import url("/components/HelpHeroSection/style.css");
+@import url("/components/HelpCategorySection/style.css");
+@import url("/components/FAQSection/style.css");
+@import url("/components/UsageGuideSection/style.css");
+@import url("/components/ShippingSection/style.css");
+@import url("/components/WarrantySection/style.css");
+@import url("/components/SupportEntrySection/style.css");
+@import url("/components/DownloadEntrySection/style.css");
+@import url("/components/HelpCTASection/style.css");
+
+:root {
+  --color-primary: #1f6f68;
+  --color-secondary: #c79a43;
+  --color-neutral-950: #18201f;
+  --color-neutral-800: #31413f;
+  --color-neutral-600: #687977;
+  --color-neutral-200: #d9e1df;
+  --color-neutral-100: #eef3f1;
+  --color-surface: #ffffff;
+  --color-background: #f7f8f5;
+  --color-success: #2e7d55;
+  --color-warning: #b7791f;
+  --color-error: #b54040;
+  --font-family-base: Arial, Helvetica, sans-serif;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --max-width: 1180px;
+  --radius-card: 8px;
+  --shadow-soft: 0 18px 50px rgba(24, 32, 31, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-neutral-950);
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.theme-container {
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+.page-container {
+  min-height: 60vh;
+}
+
+.content-container {
+  display: contents;
+}
+
+.page-placeholder {
+  min-height: 56vh;
+  padding: var(--space-64) var(--space-24);
+  background: var(--color-background);
+}
+
+.page-placeholder__inner {
+  display: grid;
+  width: min(100%, var(--max-width));
+  margin: 0 auto;
+  gap: var(--space-16);
+}
+
+.page-placeholder__inner p:last-child {
+  color: var(--color-neutral-600);
+}
+
+.split-section {
+  display: grid;
+  gap: var(--space-48);
+  grid-template-columns: 0.35fr 1fr;
+}
+
+.split-section__content {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.split-section__content p {
+  color: var(--color-neutral-600);
+  font-size: 18px;
+}
+
+.placeholder-band {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-32);
+  padding: var(--space-32);
+  border: 1px dashed var(--color-neutral-200);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.placeholder-band > p {
+  color: var(--color-neutral-600);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.12;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.section {
+  padding: var(--space-64) var(--space-24);
+}
+
+.section__inner {
+  width: min(100%, var(--max-width));
+  margin: 0 auto;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-24);
+  margin-bottom: var(--space-32);
+}
+
+.section-heading a,
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-card);
+  font-weight: 700;
+}
+
+.section-heading a {
+  color: var(--color-primary);
+}
+
+.button {
+  padding: 0 var(--space-24);
+  border: 1px solid transparent;
+}
+
+.button--primary {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.button--secondary {
+  border-color: var(--color-neutral-200);
+  background: var(--color-surface);
+  color: var(--color-neutral-950);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-12);
+  color: var(--color-secondary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding: var(--space-48) var(--space-16);
+  }
+
+  .section-heading {
+    display: grid;
+    align-items: start;
+  }
+
+  .split-section,
+  .placeholder-band {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

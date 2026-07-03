@@ -1,0 +1,10 @@
+# AIOS repository ownership
+* @AIOS-Git-Engineering-Center
+
+/00_ENTERPRISE_BLUEPRINT/ @AIOS-Foundation-Center
+/01_MASTER_ARCHITECTURE/ @AIOS-Architecture-Center
+/10_PLATFORM/ @AIOS-Platform-Center
+/12_ENTERPRISE_BUSINESS_OBJECT_CENTER/ @AIOS-Object-Center
+/16_AI_RUNTIME_CENTER/ @AIOS-Runtime-Center
+/17_ENTERPRISE_SERVICE_CENTER/ @AIOS-Service-Center
+/30_DIGITAL_PLATFORM/ @AIOS-Digital-Platform-Center

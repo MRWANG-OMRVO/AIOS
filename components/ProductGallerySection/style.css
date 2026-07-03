@@ -1,0 +1,34 @@
+.product-gallery-section {
+  background: var(--color-background);
+}
+
+.product-gallery-section__grid {
+  display: grid;
+  gap: var(--space-24);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.product-gallery-section figure {
+  margin: 0;
+}
+
+.product-gallery-section figure div {
+  display: grid;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  border-radius: var(--radius-card);
+  background: var(--color-neutral-100);
+  color: var(--color-neutral-600);
+  font-weight: 700;
+}
+
+.product-gallery-section figcaption {
+  margin-top: var(--space-12);
+  color: var(--color-neutral-600);
+}
+
+@media (max-width: 860px) {
+  .product-gallery-section__grid {
+    grid-template-columns: 1fr;
+  }
+}
